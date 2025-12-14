@@ -1,0 +1,212 @@
+@import "varMix";
+
+
+.cover {
+    height: 100vh;
+    overflow: hidden;
+    background-image: url(images/cover.webp);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: 0px 30px;
+    position: relative;
+
+    header {
+        @include header();
+    }
+
+    .header-source {
+        position: absolute;
+        bottom: 5%;
+        left: 2%;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 10px;
+        font-size: 15px;
+    }
+
+    .header-source > span {
+        padding: 10px 20px;
+        background-color: $secondaryColor;
+        color: #fff;
+        border-radius: 20px;
+        border: 1px solid $primaryColor;
+    }
+}
+
+.container {
+    width: 90%;
+    margin: 40px auto 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+    .mw-box {
+        display: grid;
+        grid-template-columns: 100%;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    
+        .mw {
+            background-color: #fff;
+            color: #000;
+            padding: 20px 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            border: 2px solid #9c9c9c;
+            border-radius: 20px;
+            transition: 250ms;
+    
+            &:hover {
+                box-shadow: $primaryShadow;
+                transform: scale(1.01);
+            }
+    
+            .mw-name {
+                color: #fff;
+                width: 100%;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+    
+                div {
+                    background-color: $secondaryColor;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    gap: 10px;
+                    padding: 10px;
+                    border-radius: 10px;
+    
+                    .mw-icon {
+                        width: 20px;
+                    }
+                }
+            }
+    
+            .mw-team {
+                display: grid;
+                grid-template-columns: 40% auto 40%;
+    
+                .team {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+                    justify-content: space-between;
+                    align-items: center;
+
+                    img {
+                        width: 50px;
+                    }
+                }
+    
+                .vs {
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+    
+                    .time {
+                        font-size: 26px;
+                    }
+                }
+            }
+    
+            .mw-info  .winstyle{
+                @include mainBtn($btn-width:100%);
+            }
+        }
+    }
+
+    .lw-box {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        box-shadow: $primaryShadow;
+        border-radius: 20px;
+
+        & > div {
+            width: 100%;
+            padding: 20px;
+            background-image: linear-gradient(45deg, $primaryColor, $secondaryColor);
+            color: #fff;
+            border: 1px solid #9c9c9c;
+            border-bottom: none;
+            border-radius: 20px 20px 0 0;
+        }
+
+        .test {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            gap: 10px;
+            border-radius: 0 0 20px 20px;
+
+            & img {
+                width: 30px;
+                margin-top: 6px;
+            }
+        }
+ 
+        & > table {
+            width: 100%;
+            border: 1px solid #9c9c9c;
+            border-top: none;
+            border-bottom: none;
+            padding: 10px;
+            border-radius: 20px;
+            border-collapse: collapse;
+    
+            #first {
+                height: 50px;
+            }
+            
+            tr:nth-child(1) {
+                background-image: linear-gradient(45deg, $primaryColor, $secondaryColor);
+                color: #fff;
+            }
+    
+            tr:nth-child(odd) {
+                background-color: #dadada;
+            }
+    
+            td, th{
+                text-align: center;
+                padding: 10px;
+            }
+    
+            .team-row {
+                display: flex;
+                justify-content: flex-start;
+                align-items: center;
+                gap: 10px;
+            }
+
+            img {
+                width: 50px;
+            }
+        }
+    }
+
+    @media screen and (min-width: 772px) {
+        .mw-box {
+            grid-template-columns: 48% 48%;
+        }
+    }
+
+    @media screen and (min-width: 1270px) {
+        .mw-box {
+            grid-template-columns: repeat(4, 23%);
+        }
+    }
+}
+
+footer {
+    @include footer();
+}

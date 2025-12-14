@@ -1,0 +1,213 @@
+/* Style the tab */
+@import "../varMix";
+
+body {
+    background-color: $secondbg !important;
+}
+
+header {
+    @include header();
+    width: 95%;
+    margin: 10px auto 0;
+
+    .winstyle {
+        background-image: url(../images/icons/backg.png) !important;
+    }
+}
+
+// Style the tab
+.tabs {
+    width: 95%;
+    margin: auto auto;
+    display: grid;
+    grid-column: 100%;
+    gap: 20px;
+
+    .tab {
+        overflow-x: auto;
+        white-space: nowrap;
+        & > div {
+            overflow: hidden;
+            display: inline-flex;
+            justify-content: flex-start;
+            align-items: center;
+            gap: 10px;
+        }
+
+        // Style the buttons inside the tab
+        button {
+            background-color: inherit;
+            border: none;
+            outline: none;
+            cursor: pointer;
+            padding: 14px 16px;
+            transition: 0.3s;
+            border-radius: 10px 10px 0 0;
+            position: relative;
+            overflow: hidden;
+            display: inline-block;
+            white-space: nowrap;
+            
+
+            &::after {
+                content: "";
+                position: absolute;
+                width: 100%;
+                height: 4px;
+                background-image: linear-gradient(90deg, $footerColor, $secondaryColor);
+                bottom: 0;
+                left: -100%;
+                display: block;
+                transition: 250ms;
+            }
+
+            // Change background color of buttons on hover
+            &:hover {
+                background-color: #ddd;
+            }
+
+            // Create an active/current tablink class
+            &.active::after {
+                display: block;
+                left: 0;
+            }
+
+            &.active {
+                background-color: #fff;
+            }
+        }
+    }
+
+    // Style the tab content
+    .tabcontent {
+        display: none;
+        padding: 20px;
+        background-color: #fff;
+        border-radius: 20px;
+        color: $primaryColor;
+        box-shadow: $primaryShadow;
+        font-size: 1.1rem;
+        opacity: 0;
+        transition: opacity 1s ease-in-out, transform 1s ease-in-out;
+        transform: translateY(20px); // Initial position for animation
+
+        a {
+            color: $footerColor !important;
+        }
+
+        a:hover {
+            text-decoration: underline !important;
+        }
+
+        .image-box {
+            margin-bottom: 30px;
+            border-radius: 10px;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+    
+            img {
+                width: 100%;
+                display: block;
+                transition: 500ms;
+                object-fit: cover;
+            }
+    
+            &:hover img {
+                transform: scale(1.1);
+            }
+        }
+
+        h1, h2 {
+            font-weight: bold !important;
+        }
+
+        &.active {
+            display: block;
+            opacity: 1;
+            transform: translateY(0); // Final position for animation
+        }
+    }
+
+    .tabcontent.initial-active {
+        display: block;
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    #tab1 {
+
+        & > div {
+            width: 70%;
+            margin: auto;
+        }
+    }
+
+    #tab2 {
+
+        .image-box {
+            max-height: 500px;
+        }
+    }
+
+    #tab3 {
+
+        .image-box {
+            max-height: 500px;
+        }
+    }
+
+    #tab5 {
+        & > div {
+
+            & > div {
+                padding: 15px;
+                border: 1px solid #ddd;
+                border-radius: 10px;
+                transition: 250ms;
+                display: flex;
+                flex-direction: column;
+                justify-content: flex-start;
+                align-items: stretch;
+
+                &:hover {
+                    background-color: $secondbg;
+                }
+            }
+
+            .image {
+                margin-bottom: 10px;
+                & > img {
+                    width: 100%;
+                    border-radius: 10px;
+                    display: block;
+                }
+            }
+
+            .caption {
+                h2 {
+                    font-size: 28px;
+                }
+            }
+
+            .click-here {
+                width: 100%;
+                
+                margin-top: auto;
+            }
+        }
+    }
+
+    @media screen and (max-width: 660px) {
+        #tab1 > div {
+            width: 100%;
+            margin: 0;
+        }
+    }
+}
+
+footer {
+    @include footer();
+    background-image: url(../images/cover.webp);
+}

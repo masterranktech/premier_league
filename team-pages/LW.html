@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liverpool - Wolverhampton</title>
+    <link rel="stylesheet" href="teamstyle.min.css">
+    <script type="text/javascript" src="win10Style.js"></script>
+    <link rel="stylesheet" href="../bootstrap/css/bootstrap.css">
+    <script src="../bootstrap/js/bootstrap.bundle.js"></script>
+    <style>
+        .match-back {
+            background-image: linear-gradient(45deg, #ab1d1d, #FFA500);
+        }
+        .match-back::before {
+            background-image: linear-gradient(90deg, #ab1d1d, #FFA500);
+        }
+
+        #p1 {
+            background-color: #ab1d1d !important;
+        }
+
+        #p2 {
+            background-color: #FFA500 !important;
+        }
+
+        .stadium {
+            background-image: url(../stadiums/anfield.webp) !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- my header -->
+    <header>
+        <div class="menu-container">
+            <button class="menu-button">
+                <div class="main-logo">
+                    <img src="../images/pl-main-logo.png" alt="logo">
+                </div>
+                Menu
+            </button>
+            <div class="menu-panel">
+                <a href="../index.html">Home</a>
+                <a href="../services-page/services.html">Services</a>
+                <a href="../about-page/about.html">About</a>
+            </div>
+        </div>
+        <div class="header-link">
+            <a href="../index.html">Home</a>
+            <a href="../services-page/services.html">Services</a>
+            <a href="../about-page/about.html">About</a>
+        </div>
+        <div class="main-logo">
+            <img src="../images/pl-main-logo.png" alt="logo">
+        </div>
+        <div class="header-sign">
+            <div class="winstyle">
+                <a href="../sign-page/index.html">
+                    <div>Sign In</div>
+                </a>
+                <a href="../sign-page/index.html">
+                    <div>Sign Up</div>
+                </a>
+            </div>
+        </div>
+    </header>
+    <!-- main content -->
+    <main class="row justify-content-between mx-auto my-5 container gap-3">
+        <div class="match-back col-lg col-md-12">
+            <div class="match">
+                <div class="team">
+                    <img src="../images/teams-logo/liverpool.png" alt="logo">
+                    <p>Liverpool</p>
+                </div>
+                <div class="result">
+                    <p>2 - 0</p>
+                </div>
+                <div class="team">
+                    <img src="../images/teams-logo/wolves.png" alt="logo" class="mt-4">
+                    <p>wolves</p>
+                </div>
+            </div>
+        </div>
+        <div class="stadium col-lg col-md-12">
+            <div class="stadium-name">
+                <img src="../images/icons/stadium.png" alt="icon">
+                <span>Anfield</span>
+            </div>
+            <div class="stadium-caption">
+                <div>
+                    <p>Anfield is a football stadium in Anfield, Liverpool, England, which has a seating capacity of 60,725 making it the fifth largest football stadium in England.[4] It has been the home of Liverpool F.C.</p>
+                </div>
+            </div>
+        </div>
+        <div class="w-100"></div>
+        <div class="detail-box col-lg col-md-12">
+            <div class="title text-center mb-4">
+                <p class="h2 fw-bold m-0">Match Stats</p>
+            </div>
+            <div class="detail">
+                <span>Possession %</span>
+                <div class="progress-stacked h-auto">
+                    <div class="progress"role="progressbar" aria-label="Segment one" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100" style="width: 68%">
+                      <div class="progress-bar" id="p1">68</div>
+                    </div>
+                    <div class="progress"role="progressbar" aria-label="Segment two" aria-valuenow="32" aria-valuemin="0" aria-valuemax="100" style="width: 32%">
+                      <div class="progress-bar" id="p2">32</div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="detail">
+                <span>Shots on target</span>
+                <div class="progress-stacked h-auto">
+                    <div class="progress"role="progressbar" aria-label="Segment one" aria-valuenow="79" aria-valuemin="0" aria-valuemax="100" style="width: 79%">
+                      <div class="progress-bar" id="p1">14</div>
+                    </div>
+                    <div class="progress"role="progressbar" aria-label="Segment two" aria-valuenow="21" aria-valuemin="0" aria-valuemax="100" style="width: 21%">
+                      <div class="progress-bar" id="p2">3</div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="detail">
+                <span>Passes</span>
+                <div class="progress-stacked h-auto">
+                    <div class="progress"role="progressbar" aria-label="Segment one" aria-valuenow="67" aria-valuemin="0" aria-valuemax="100" style="width: 67%">
+                      <div class="progress-bar" id="p1">621</div>
+                    </div>
+                    <div class="progress"role="progressbar" aria-label="Segment two" aria-valuenow="33" aria-valuemin="0" aria-valuemax="100" style="width: 33%">
+                      <div class="progress-bar" id="p2">303</div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="detail">
+                <span>Tackles</span>
+                <div class="progress-stacked h-auto">
+                    <div class="progress"role="progressbar" aria-label="Segment one" aria-valuenow="48" aria-valuemin="0" aria-valuemax="100" style="width: 48%">
+                      <div class="progress-bar" id="p1">22</div>
+                    </div>
+                    <div class="progress"role="progressbar" aria-label="Segment two" aria-valuenow="52" aria-valuemin="0" aria-valuemax="100" style="width: 52%">
+                      <div class="progress-bar" id="p2">23</div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="detail">
+                <span>Corners</span>
+                <div class="progress-stacked h-auto">
+                    <div class="progress"role="progressbar" aria-label="Segment one" aria-valuenow="83" aria-valuemin="0" aria-valuemax="100" style="width: 83%">
+                      <div class="progress-bar" id="p1">10</div>
+                    </div>
+                    <div class="progress"role="progressbar" aria-label="Segment two" aria-valuenow="17" aria-valuemin="0" aria-valuemax="100" style="width: 17%">
+                      <div class="progress-bar" id="p2">2</div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="detail">
+                <span>Offsides</span>
+                <div class="progress-stacked h-auto">
+                    <div class="progress"role="progressbar" aria-label="Segment one" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 60%">
+                      <div class="progress-bar" id="p1">3</div>
+                    </div>
+                    <div class="progress"role="progressbar" aria-label="Segment two" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" style="width: 40%">
+                      <div class="progress-bar" id="p2">2</div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="detail">
+                <span>Yellow cards</span>
+                <div class="progress-stacked h-auto">
+                    <div class="progress"role="progressbar" aria-label="Segment one" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" style="width: 50%">
+                      <div class="progress-bar" id="p1">1</div>
+                    </div>
+                    <div class="progress"role="progressbar" aria-label="Segment two" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" style="width: 50%">
+                      <div class="progress-bar" id="p2">1</div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="detail">
+                <span>Fouls conceded</span>
+                <div class="progress-stacked h-auto">
+                    <div class="progress"role="progressbar" aria-label="Segment one" aria-valuenow="58" aria-valuemin="0" aria-valuemax="100" style="width: 58%">
+                      <div class="progress-bar" id="p1">14</div>
+                    </div>
+                    <div class="progress"role="progressbar" aria-label="Segment two" aria-valuenow="42" aria-valuemin="0" aria-valuemax="100" style="width: 42%">
+                      <div class="progress-bar" id="p2">10</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- player -->
+        <div class="gp-box col-lg col-md-12">
+            <div class="title text-center mb-4">
+                <p class="h2 fw-bold m-0">Game Plan</p>
+            </div>
+            <div class="gp">
+                <div class="gp-left gp-items">
+                    <div>
+                        <img src="../images/teams-logo/liverpool.png" alt="logo">
+                        <span class="h4 fw-bold m-0">Liverpool</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>1.</span>
+                        <span>Alisson Becker</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>4.</span>
+                        <span>Virgil Van-Dijk #C</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>26.</span>
+                        <span>Andy Robertson</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>66.</span>
+                        <span>Trent Alexander-Arnold</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>78.</span>
+                        <span>Jarell Quansah</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>3.</span>
+                        <span>Wataru Endo</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>10.</span>
+                        <span>Aexis Mac-Allister</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>19.</span>
+                        <span>Harvey Ellliott</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>7.</span>
+                        <span>Luis Diaz</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>11.</span>
+                        <span>Moohammed Salah</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>18.</span>
+                        <span>Cody Gakpo</span>
+                    </div>
+                </div>
+                <div class="gp-right gp-items">
+                    <div>
+                        <img src="../images/teams-logo/wolves.png" alt="logo">
+                        <span class="h4 fw-bold m-0">wolves</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>.1</span>
+                        <span>Jose Sa</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>.4</span>
+                        <span>Santiago Bueno</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>.23</span>
+                        <span>Maximilian Kilman #C</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>.24</span>
+                        <span>Toti Gomes</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>.3</span>
+                        <span>Rayan Aït-Nouri</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>.5</span>
+                        <span>Mario Lemina</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>.8</span>
+                        <span>Joao Gomes</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>.22</span>
+                        <span>Nelsom Semedo</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>.27</span>
+                        <span>Jean-Ricner Ballegarde</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>.11</span>
+                        <span>Hwang Hee-Chan</span>
+                    </div>
+                    <hr>
+                    <div>
+                        <span>.12</span>
+                        <span>Matheus Cunha</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- slide show -->
+    <div class="container mb-5"> 
+        <div id="carouselExampleAutoplaying" class="carousel slide mycarousel carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active" data-bs-interval="3500">
+                <img src="match-image/lw1.webp" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item" data-bs-interval="3500">
+                <img src="match-image/lw2.webp" class="d-block w-100" alt="...">
+              </div>
+              <div class="carousel-item" data-bs-interval="3500">
+                <img src="match-image/lw3.webp" class="d-block w-100" alt="...">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        <div class="news-box mt-5">
+            <div class="news-title">
+                <h2>News</h2>
+            </div>
+            <div class="news-item">
+                <a href="#">
+                    <img src="../images/news/lw1.webp" alt="news">
+                    <p>'I'll never walk alone' - Watch Klopp's Liverpool farewell speech</p>
+                </a>
+                <a id="news-c" href="#">
+                    <img src="../images/news/lw2.webp" alt="news">
+                    <p>Watch: How 2023/24's FINAL DAY unfolded</p>
+                </a>
+                <a href="#">
+                    <img src="../images/news/lw3.webp" alt="news">
+                    <p>Watch Klopp lead Anfield's Arne Slot chant</p>
+                </a>
+                <a href="#">
+                    <img src="../images/news/lw4.webp" alt="news">
+                    <p>GOOSEBUMPS: Klopp fist-pumps Anfield one last time</p>
+                </a>
+            </div>
+            <div class="more">
+                <hr>
+                <div class="winstyle">
+                    <a href="#">
+                        <div>More</div>
+                    </a>
+                </div>
+                <hr>
+            </div>
+        </div>
+    </div>
+    <!-- footer -->
+    <footer>
+        <ul>
+            <li>
+                <h4>Premire League</h4>
+            </li>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Fixtures</a></li>
+            <li><a href="#">Results</a></li>
+            <li><a href="#">Tables</a></li>
+            <li><a href="#">Stats</a></li>
+            <li><a href="#">News</a></li>
+        </ul>
+        <ul>
+            <li>
+                <h4>Fantasy</h4>
+            </li>
+            <li><a href="#">FPL Home</a></li>
+            <li><a href="#">My Team</a></li>
+            <li><a href="#">FPL Transfers</a></li>
+            <li><a href="#">Leagues</a></li>
+            <li><a href="#">FPL Fixtures</a></li>
+            <li><a href="#">Statistics</a></li>
+            <li><a href="#">The Scout</a></li>
+            <li><a href="#">FPL Draft</a></li>
+        </ul>
+        <ul>
+            <li>
+                <h4>Football & Community</h4>
+            </li>
+            <li><a href="#">Wider Football</a></li>
+            <li><a href="#">PL Charitable Fund</a></li>
+            <li><a href="#">Community</a></li>
+            <li><a href="#">Youth Development</a></li>
+            <li><a href="#">No Room for Racism</a></li>
+            <li><a href="#">Mental Health</a></li>
+            <li><a href="#">Rainbow Laces</a></li>
+            <li><a href="#">Poppy</a></li>
+        </ul>
+        <ul>
+            <li>
+                <h4>About</h4>
+            </li>
+            <li><a href="#">Overview</a></li>
+            <li><a href="#">What we do</a></li>
+            <li><a href="#">Governance</a></li>
+            <li><a href="#">Statement of Principles</a></li>
+            <li><a href="#">Inclusion</a></li>
+            <li><a href="#">Publications</a></li>
+            <li><a href="#">Partners</a></li>
+            <li><a href="#">Legal</a></li>
+            <li><a href="#">Safeguarding</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Media</a></li>
+        </ul>
+        <ul>
+            <li>
+                <h4>Stats</h4>
+            </li>
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">Player Stats</a></li>
+            <li><a href="#">Club Stats</a></li>
+            <li><a href="#">All-time Stats</a></li>
+            <li><a href="#">Milestones</a></li>
+            <li><a href="#">Records</a></li>
+            <li><a href="#">Head-to-Head</a></li>
+            <li><a href="#">Player Comparison</a></li>
+            <li><a href="#">Awards</a></li>
+        </ul>
+        <ul>
+            <li>
+                <h4>More</h4>
+            </li>
+            <li><a href="#">History</a></li>
+            <li><a href="#">Hall of Fame</a></li>
+            <li><a href="#">PL30</a></li>
+            <li><a href="#">Referees</a></li>
+            <li><a href="#">Managers</a></li>
+        </ul>
+    </footer>
+</body>
+</html>

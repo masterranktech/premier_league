@@ -1,0 +1,333 @@
+@import "../varMix";
+
+@mixin boxes() {
+    border-radius: 20px;
+    height: 300px;
+    transition: 250ms;
+
+    &:hover {
+        box-shadow: $primaryShadow;
+    }
+}
+
+@mixin box-scroll() {
+
+    &::-webkit-scrollbar-track {
+        background: #f1f1f1;
+        border-radius: 10px;
+        /* Round the track */
+        margin: 10px;
+        /* Ensure track stays within the box */
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background: #888;
+        border-radius: 10px;
+        /* Round the handle */
+        border: 2px solid #f1f1f1;
+        /* Matches the track background */
+    }
+
+    &::-webkit-scrollbar-thumb:hover {
+        background: #555;
+    }
+
+    &::-webkit-scrollbar {
+        width: 8px;
+    }
+}
+
+.vl {
+    width: 2px;
+    height: 100%;
+    background-color: #afafaf;
+}
+
+body {
+    background-color: $secondbg !important;
+}
+
+header {
+    @include header();
+    width: 95%;
+    margin: 10px auto 0;
+
+    .winstyle {
+        background-image: url(../images/icons/backg.png) !important;
+    }
+}
+
+main {
+    margin: 40px auto !important;
+
+    .match-back {
+        padding: 20px;
+        color: #fff;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 1;
+        @include boxes();
+
+        &:hover .match {
+            transform: scale(1.03) translateY(-5px);
+        }
+
+        &:hover::before {
+            opacity: 1;
+        }
+
+        &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+            opacity: 0;
+            z-index: -1;
+            transition: 250ms;
+        }
+
+        .match {
+            display: flex;
+            justify-content: space-between;
+            align-items: stretch;
+            transition: 250ms;
+
+            .team {
+                width: 30%;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                align-items: center;
+                gap: 10px;
+                font-size: 20px;
+                font-weight: bold;
+
+                img {
+                    width: 100%;
+                }
+            }
+
+            .result {
+                width: 20%;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                font-weight: bold;
+                font-size: 40px;
+            }
+
+            p {
+                transition: 250ms;
+                margin: 0;
+            }
+
+            &:hover p {
+                text-shadow: $primaryShadow;
+            }
+        }
+    }
+
+    .stadium {
+        background-color: black;
+        background-image: url(../stadiums/etihad.webp);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        padding: 20px;
+        position: relative;
+        overflow: hidden;
+        @include boxes();
+
+        &:hover .stadium-name {
+            padding: 10px 30px;
+        }
+
+        &:hover .stadium-caption {
+            bottom: -1%;
+
+        }
+
+        .stadium-name {
+            margin: 0 auto;
+            transition: 250ms;
+            padding: 10px 20px;
+            background-color: rgba(0, 0, 0, 0.5);
+            box-shadow: $primaryShadow;
+            backdrop-filter: blur(5px);
+            gap: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #fff;
+            border-radius: 20px;
+        }
+
+        .stadium-caption {
+            text-align: center;
+            position: absolute;
+            bottom: -100%;
+            left: 0;
+            height: 70%;
+            transition: 250ms;
+
+            &>div {
+                padding: 10px 20px;
+                background-color: rgba(0, 0, 0, 0.5);
+                box-shadow: $primaryShadow;
+                backdrop-filter: blur(5px);
+                font-size: 20px;
+                color: #fff;
+                border-radius: 20px 20px 0 0;
+                display: inline-block;
+                width: 90%;
+                text-align: justify;
+                height: 100%;
+            }
+        }
+
+        img {
+            width: 20px;
+        }
+    }
+
+    .detail-box {
+        background-color: #fff;
+        border: $primaryBorder;
+        padding: 10px 20px 20px;
+        overflow-y: scroll;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: stretch;
+        position: relative;
+        @include boxes();
+    
+        .detail {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+    
+            &>span {
+                width: 30%;
+                font-size: 20px;
+                font-weight: bold;
+            }
+    
+            .progress-stacked {
+                width: 70%;
+    
+                .progress {
+                    height: 30px;
+                    font-size: 20px;
+                    font-weight: bold;
+                }
+            }
+        }
+
+        @include box-scroll();
+    }
+
+    .gp-box {
+        background-color: #fff;
+        border: $primaryBorder;
+        padding: 10px 20px 20px; //20px for x
+        overflow-y: scroll;
+
+        .gp {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            height: 100%;
+
+            .gp-items {
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                justify-content: flex-start;
+                align-items: flex-start;
+                padding: 0 10px;
+                padding-bottom: 20px;
+
+                & > div {
+                    width: 100%;
+                    display: flex;
+                    justify-content: flex-start;
+                    align-items: center;
+                    gap: 7px;
+                }
+
+                hr {
+                    width: 100%;
+                }
+            }
+
+            .gp-right > div {
+                flex-direction: row-reverse;
+            }
+        }
+
+        img {
+            width: 20px;
+        }
+        @include boxes();
+        @include box-scroll();
+    }
+}
+
+.news-box {
+    .winstyle {
+        background-image: url(../images/icons/backg.png) !important;
+    }
+}
+
+.mycarousel {
+    height: 80vh;
+    overflow: hidden !important;
+    border-radius: 20px;
+    box-shadow: $primaryShadow;
+
+    .carousel-inner {
+        height: 100% !important;
+    }
+
+    .carousel-item {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        height: 100% !important;
+
+        img {
+            object-fit: cover !important;
+            object-position: center !important;
+            height: 100% !important;
+        }
+    }
+}
+
+footer {
+    @include footer();
+    background-image: url(../images/cover.webp) !important;
+}
+
+#apologize {
+    padding: 10px;
+    box-shadow: $primaryShadow;
+    background-color: #fff;
+    border-radius: 20px;
+    text-align: center;
+}
